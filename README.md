@@ -65,7 +65,7 @@ camera moving, which shifts parked cars into the zones.
 
 The sample video used by the original project, scaled to 1280 × 720.
 
-![Signal and counted vehicles over time on the public highway clip](results/highway.png)
+![Signal and counted vehicles over time on the public highway clip](results/highway_full_cycle.png)
 
 | Direction | Counted by the system | True count |
 | --- | --- | --- |
