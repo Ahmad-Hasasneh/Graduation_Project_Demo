@@ -1,0 +1,11 @@
+# No footage, frames or model files in this repository.
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.pt
+.DS_Store
