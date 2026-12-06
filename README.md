@@ -17,6 +17,9 @@ Al-Balqa Applied University, Al-Salt, Jordan (2023/2024). The 2026 rework is by 
 **Demo video** of the original 2024 project:
 <https://drive.google.com/file/d/1df7M-D6slysFKwhYlrVuCXmTsOK7U3SB/view?usp=sharing>
 
+**Result video** of the 2026 rework (61 s, own recording):
+<https://github.com/Ahmad-Hasasneh/Graduation_Project_Demo/releases/download/results-2026/traffic_light_2026_result.mp4>
+
 ## How it works
 
 1. **Find and follow vehicles.** YOLOv8 detects cars, motorcycles, buses and trucks in each frame;
