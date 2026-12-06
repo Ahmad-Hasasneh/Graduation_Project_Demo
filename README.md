@@ -17,8 +17,9 @@ Al-Balqa Applied University, Al-Salt, Jordan (2023/2024). The 2026 rework is by 
 **Demo video** of the original 2024 project:
 <https://drive.google.com/file/d/1df7M-D6slysFKwhYlrVuCXmTsOK7U3SB/view?usp=sharing>
 
-**Result video** of the 2026 rework (61 s, own recording):
-<https://github.com/Ahmad-Hasasneh/Graduation_Project_Demo/releases/download/results-2026/traffic_light_2026_result.mp4>
+**Result video** of the 2026 rework (61 s, own recording), with an advert screen for each
+direction that plays while it is red. The adverts are sample cards, not real advert clips:
+<https://drive.google.com/file/d/1AEy8c25H7AjZyC-_mdTH8u4C5skGZ17N/view?usp=sharing>
 
 ## How it works
 
